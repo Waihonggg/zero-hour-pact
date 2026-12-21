@@ -1,0 +1,17 @@
+{
+  "name": "零时契约",
+  "short_name": "零时契约",
+  "description": "召唤 55 位原创契约者，强化武器、养宠物、换造型，用华丽必杀夺回停在零点的城市！",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0a22",
+  "theme_color": "#0d0a22",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
